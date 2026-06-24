@@ -1,0 +1,19 @@
+# Godogen 资产生成工具链 - Python 依赖
+# 安装方式: pip install --break-system-packages -r requirements.txt
+
+# HTTP 请求
+requests>=2.31.0
+
+# 图像处理
+pillow>=10.0.0
+numpy>=1.24.0
+
+# 背景去除（BiRefNet / U2Net / ISNet 模型）
+rembg>=2.0.50
+pymatting>=1.1.12
+
+# ONNX 推理（rembg 后端）
+onnxruntime>=1.16.0
+
+# Google Gemini API（图像生成 + 视觉 QA）
+google-generativeai>=0.8.0

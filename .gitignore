@@ -1,0 +1,87 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.pytest_cache/
+.venv/
+venv/
+ENV/
+env/
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Godot
+.godot/
+*.import
+*.translation
+*.uid
+project_settings.bak
+export_presets.cfg.bak
+
+# 构建产物
+bin/
+obj/
+build/
+Build/
+Bin/
+Obj/
+
+# 截图和临时资产
+screenshots/
+assets/
+temp_assets/
+output/
+
+# 日志
+*.log
+logs/
+
+# 环境变量
+.env
+.env.local
+.env.*.local
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*.msi
+
+# IDE / 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.cproject
+.settings/
+
+# 备份文件
+*.bak
+*.backup
+*.old
+*.orig
+
+# 生成的游戏项目（临时）
+generated_projects/
+godot_projects/
+workspace/
+tmp/
+temp/
